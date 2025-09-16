@@ -1,10 +1,10 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { mount } from '@vue/test-utils'
-import TariffWizard from '../app/TariffWizard.vue'
-import { getTariffs } from '../util/api'
+import TariffWizard from '../app/components/TariffWizard.vue'
+import { getTariffs } from '../app/utils/tariffs'
 
 // Mock the API
-vi.mock('../util/api', () => ({
+vi.mock('../app/utils/tariffs', () => ({
   getTariffs: vi.fn()
 }))
 

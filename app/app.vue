@@ -4,24 +4,16 @@
         <header>
             <h1 style="margin: 0">Polarstern Energie</h1>
         </header>
-        <main>
-            <TariffWizard />
-        </main>
+        <NuxtPage />
     </div>
 </template>
 
 <script setup lang="ts">
-import TariffWizard from "./TariffWizard.vue";
 </script>
 
 <style>
-html {
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-body {
-    margin: 0;
-}
+html { font-family: "Helvetica LT W01", Helvetica, Arial, Lucida Grande, sans-serif; }
+body {  color: #ffffff; margin: 0; background-color: #142828; }
 
 header {
     background: #142828;
